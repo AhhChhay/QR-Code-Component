@@ -1,0 +1,80 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* Body */
+body{
+    background-color: #d5e1ef;
+
+}
+/* Center the card */
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+/* Card Styles */
+.card{
+    background-color: white;
+    width: 100%;
+    max-width: 320px;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+/* QR-image */
+.card img{
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+/* Title */
+.card h1{
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #1f3251;
+}
+/* Description */
+.card p{
+    font-size: 14px;
+    color: 7b879d;
+    opacity: 60%;
+    line-height: 1.5;
+}
+/* 📲 Tablet (≥ 768px) */
+@media (min-width: 768px) {
+    .card {
+        max-width: 350px;
+        padding: 20px;
+    }
+
+    .card h2 {
+        font-size: 20px;
+    }
+
+    .card p {
+        font-size: 15px;
+    }
+}
+
+/* 💻 Desktop (≥ 1024px) */
+@media (min-width: 1024px) {
+    .card {
+        max-width: 380px;
+        padding: 24px;
+    }
+
+    .card h2 {
+        font-size: 22px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+}
